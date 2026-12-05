@@ -28,5 +28,5 @@ An end-to-end cloud analytics pipeline that syncs CRM data from **Salesforce** i
 - `assets/` — Dashboard preview screenshots
 
 ## How to Open
-1. Download `powerbi/Salesforce_CRM_Dashboard.pbix` and open it in **Power BI Desktop**.
+1. Download `Sales_force_portfolio_project.pbix` and open it in **Power BI Desktop**.
 2. *(Optional)* Review `sql/snowflake_salesforce_bi.sql` to see the view transformations powering the live DirectQuery layer.
