@@ -22,11 +22,11 @@ An end-to-end cloud analytics pipeline that syncs CRM data from **Salesforce** i
 - **Channel Share Donut Chart:** Percentage breakdown of pipeline contribution by acquisition channel
 
 ## Repository Structure
-- `powerbi/` — Power BI dashboard file (`.pbix`)
-- `sql/` — Snowflake SQL script to build the `SALESFORCE_BI` reporting views
-- `apex/` — Apex script used to seed relational Salesforce CRM records
-- `assets/` — Dashboard preview screenshots
+- `Sales force portfolio project.pbix` — Power BI dashboard file
+- `snowflake_salesforce_bi.sql` — Snowflake SQL views powering the `SALESFORCE_BI` reporting layer
+- `generate_dummy_data.apex` — Apex script used to seed relational Salesforce CRM records
+- `Project.png` — Dashboard preview screenshot
 
 ## How to Open
-1. Download `Sales_force_portfolio_project.pbix` and open it in **Power BI Desktop**.
-2. *(Optional)* Review `sql/snowflake_salesforce_bi.sql` to see the view transformations powering the live DirectQuery layer.
+1. Download `Sales force portfolio project.pbix` and open it in **Power BI Desktop**.
+2. *(Optional)* Review `snowflake_salesforce_bi.sql` to see the view transformations behind the live DirectQuery layer.
